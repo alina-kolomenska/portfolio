@@ -25,8 +25,8 @@ export const education: EducationEntry[] = [
       src: '/education/kyiv-electromechanical-diploma.webp',
       thumbnail: '/education/kyiv-electromechanical-diploma-thumb.webp',
       width: 2000,
-      height: 1382,
-      alt: 'Two-page Junior Specialist’s diploma with honours in Ukrainian and English, issued under former last name Laktionova by Kyiv Electromechanical College for completing the course in 2017; program subject area Administration of computer systems and networks, professional qualification technician of system administration; dated 24 July 2020.',
+      height: 1397,
+      alt: 'Junior Specialist’s diploma with honours in Ukrainian and English, issued under former last name Laktionova by Kyiv Electromechanical College for completing the full course in 2017; program subject area Administration of computer systems and networks, professional qualification technician of system administration; dated 30 June 2017.',
     },
   },
 ]
