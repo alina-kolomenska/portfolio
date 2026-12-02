@@ -7,7 +7,7 @@ export const profile: Profile = {
   role: 'Full-Stack Engineer',
   tagline:
     'Full-stack engineer with a strong frontend focus and 5+ years building SaaS products and brand websites for healthcare, legaltech, and consumer goods clients. Open to frontend, full-stack, and AI-first roles.',
-  location: 'Ukraine',
+  location: 'Ukraine / Italy',
   countryCode: 'UA',
   availability: 'Available now',
   email: 'alina.kolomenska@gmail.com',
