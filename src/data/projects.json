@@ -157,18 +157,19 @@
   {
     "title": "Djinni Job-Search CLI",
     "company": "Personal project",
-    "period": "Oct 2026",
+    "period": "Oct – Dec 2026",
     "description": [
-      "A command-line tool and Claude Code skill for searching IT jobs on Djinni, the Ukrainian tech job board, and reading full postings. Built AI-first with Claude Code: I set the requirements, tested the result, and verified the parser against live pages."
+      "A command-line tool and Claude Code skill for searching IT jobs on Djinni, the Ukrainian tech job board, and reading full postings. Built AI-first with Claude Code: I set the requirements, tested the result, and verified the parser against live pages.",
+      "Merged into community-portals, the shared portal repo of the open-source ai-job-search project, where I maintain it as code owner."
     ],
     "highlights": [
       "Search with filters for keywords, category, remote or office work, candidate region, city, salary, and posting age; output as JSON, a table, or plain text.",
       "Zero runtime dependencies: plain fetch and HTML/JSON-LD parsing on Bun.",
       "Retries with exponential backoff, and strips hidden text from listings before output.",
-      "45 tests on synthetic fixtures and a mocked fetch, plus an opt-in live smoke test, run in GitHub Actions CI."
+      "121 tests on synthetic fixtures and a mocked fetch, plus an opt-in live smoke test, run in GitHub Actions CI."
     ],
     "tags": ["TypeScript", "Bun", "CLI", "Claude Code", "GitHub Actions"],
     "images": [],
-    "links": ["https://github.com/alina-kolomenska/djinni-search-cli"]
+    "links": ["https://github.com/ai-job-search-dev/community-portals/tree/main/portals/ua/djinni-search"]
   }
 ]
